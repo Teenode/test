@@ -1,0 +1,288 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(255,255,255);
+    width: 100%;
+    height: 376rem;
+    overflow-x: hidden;
+}
+
+.forallheader{
+    padding: 2rem 5rem;
+    display: flex;
+    justify-content: space-between;
+    /* grid-template-columns: 3fr 1fr; */
+
+}
+.forallheaderimg img{
+    height: 2rem;
+    /* margin-left: 2rem; */
+}
+.forallheadertxt{
+    font-family: Roboto
+sans-serif;
+font-size: 1.3rem;
+color: rgb(86,87,89);
+display: flex;
+gap: 1rem;
+
+}
+.forallheadertxt a{
+    text-decoration: none;
+    color: rgb(86,87,89);
+}
+.forallheadertxt a:hover{
+    color: rgba(252, 66, 66, 0.871);
+}
+.smallredball{
+    height: 1.2rem;
+    width: 1.2rem;
+    background-color: red;
+    border-radius: 3rem;
+    position: absolute;
+    left: 1.5rem;
+    top: 0.85rem;
+}
+.forallheaderbtn{
+    position: relative;
+    bottom: 0.6rem;
+    
+}
+.forallheaderbtn button{
+    height: 2.9rem;
+    width: 11rem;
+    border: 1px solid grey;
+    border-radius: 2rem;
+    background-color: rgba(250, 235, 215, 0);
+    color: red;
+    font-size: 1.1rem;
+    font-weight: bold;
+    padding-left: 1.7rem;
+}
+.forallheaderbtn button:hover{
+    color: rgb(10, 10, 74);
+    border: 1px solid rgba(255, 0, 0, 0.475);
+}
+.forallheaderbtn:hover .smallredball{
+    background-color: rgb(10, 10, 74);
+}
+.forheaderright{
+    display: flex;
+    gap: 1rem;
+
+}
+.section1header{
+    display: block;
+    margin:auto;
+    margin-top: 2rem;
+
+}
+.section1header p{
+    font-size: 3.2rem;
+    font-family: Roboto
+sans-serif;
+color: rgb(86,87,89);
+}
+.section1header h2{
+    font-size: 3rem;
+    font-family: Roboto
+sans-serif;
+    font-weight: bold;
+    margin: 0.8rem;
+}
+.section1header p , h2{
+    text-align: center;
+}
+.section1btn{
+    margin-left: 42.5rem;
+    margin-top: 2rem;
+    
+}
+.section1btn button{
+    height: 3.5rem;
+    width: 11rem;
+    border: 1px solid grey;
+    border-radius: 2rem;
+    background-color: red;
+    color: white;
+    font-size: 1.3rem;
+    font-weight: bold;
+    border: 0;
+    /* text-align: center;
+    align-content: center; */
+    /* margin-left: ; */
+
+}
+.section2header{
+    margin: 3rem 7rem;
+}
+.section2header img{
+    height: 37rem;
+}
+.carolimg{
+    padding: 3rem 8rem;
+    width: 95rem;
+}
+.forroundnav{
+    display: flex;
+    gap: 0.2rem;
+    margin-left: 47rem;
+    margin-bottom: 5rem;
+
+}
+.roundnav{
+    height: 0.7rem;
+    width: 0.7rem;
+    background-color: red;
+    border-radius: 2rem;
+    
+
+}
+.section3all h2{
+    font-size: 2rem;
+    margin-top: 1rem;
+}
+.forsocials{
+    display: flex;
+    gap: 1.3rem;
+    margin-left: 41rem;
+    margin-top: 1.5rem;
+    
+}
+.forsocials i{
+    font-size: 2.5rem;
+    
+}
+.section3all p{
+    font-size: 2.5rem;
+    text-align: center;
+     margin-top: 1rem;
+}
+.commentvorder{
+    /* margin-top: 5rem; */
+    height: 24rem;
+    width: 40rem;
+    background-color: 
+    rgb(241,245,249);
+    border: 1px solid;
+    border-radius: 1.2rem;
+    margin: 2rem auto;
+    padding: 3rem 2rem;
+    border: 0;
+
+}
+.commentvorder img{
+    height: 6rem;
+    padding-left: 15rem;
+}
+.section5{
+    display: flex;
+    gap: 4rem;
+    justify-content: center;
+    margin-top: 3rem;
+}
+.commentvorder p{
+    margin-bottom: 3rem;
+    font-size: 1rem;
+    margin-top: 2rem;
+    text-align: center;
+    line-height: 2;
+    font-family: Roboto
+sans-serif;
+}
+.section5foralltxt{
+    margin-top: 3rem;
+}
+.section5foralltxt li{
+    list-style: none;
+    font-size: 3rem;
+    font-weight: 400;
+    line-height: 1;
+}
+.section5foralltxt p{
+    list-style: none;
+    font-size: 1.4rem;
+    margin-top: 1rem;
+    line-height: 1.5;
+}
+.section5forallimg img{
+    height: 25rem;
+}
+
+
+.section7header{
+    display: block;
+    margin:auto;
+    margin-top: 2rem;
+
+}
+.section7header a{
+    font-size: 1.2rem;
+    font-family: Roboto
+sans-serif;
+color: rgb(228, 68, 71);
+text-decoration: none;
+text-align: center;
+margin: 1rem 43rem;
+
+}
+.section7header h2{
+    font-size: 3rem;
+    font-family: Roboto sans-serif;
+    font-weight: bold;
+    margin: 0.8rem;
+}
+.section7header h2{
+    text-align: center;
+}
+.section7btn{
+    margin-left: 42.5rem;
+    margin-top: 2rem;
+    
+}
+.sec7anchor{
+    margin: auto;
+}
+.section7btn button{
+    height: 3.5rem;
+    width: 11rem;
+    border: 1px solid grey;
+    border-radius: 2rem;
+    background-color: red;
+    color: white;
+    font-size: 1.3rem;
+    font-weight: bold;
+    border: 0;
+    /* text-align: center;
+    align-content: center; */
+    /* margin-left: ; */
+
+}
+.socials{
+    color: red;
+    display: flex;
+    gap: 1rem;
+    margin: 0rem 46rem;
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+}
+.footerlogo img{
+    height: 8rem;
+    margin: 0rem 45rem;
+}
+.footernav{
+    font-size: 1rem;
+    text-align: center;
+    
+}
+.footernav a{
+    color: black;
+    text-decoration: none;
+}
+.footerlast{
+    text-align: center;
+    margin-top: 1rem;
+}
